@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI-powered custom local guide for travelers in Korea. Discover authentic restaurants, cafes, cultural gems, and neighborhood paths tailored to your tastes.">
+  <title>K-Local AI Guide - Authentic Korean Travel Planner</title>
+  
+  <!-- Google Fonts: Outfit & Noto Sans KR -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- Lucide Icons (CDN) -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="app-wrapper">
+    <!-- Global Header -->
+    <header class="app-header">
+      <div class="header-brand">
+        <i data-lucide="compass" class="logo-icon" id="header-logo-icon"></i>
+        <div class="logo-texts">
+          <h1 id="brand-title">K-Local AI Guide</h1>
+          <p id="brand-subtitle">Your Authentic Korean Companion</p>
+        </div>
+        <div class="avatar-group">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&auto=format&fit=crop&q=80" alt="Explorer 1">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&auto=format&fit=crop&q=80" alt="Explorer 2">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&auto=format&fit=crop&q=80" alt="Explorer 3">
+          <span class="avatar-count">1.7K+ explorers</span>
+        </div>
+      </div>
+      <div class="header-actions">
+        <div class="badge-status">
+          <span class="status-dot"></span>
+          <span id="badge-status-text">AI Local Database Loaded</span>
+        </div>
+        <!-- Language Selector -->
+        <div class="lang-selector" id="lang-selector-group">
+          <button class="lang-btn active" id="btn-lang-en" data-lang="en">🇺🇸 English</button>
+          <button class="lang-btn" id="btn-lang-ko" data-lang="ko">🇰🇷 한국어</button>
+          <button class="lang-btn" id="btn-lang-ja" data-lang="ja">🇯🇵 日本語</button>
+          <button class="lang-btn" id="btn-lang-zh" data-lang="zh">🇨🇳 中文</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Grid Workspace -->
+    <main class="dashboard-grid">
+      
+      <!-- Left Panel: Settings & Planner -->
+      <aside class="glass-card glow-card" id="planner-aside">
+        <div class="planner-title-bar">
+          <i data-lucide="sparkles"></i>
+          <h2 id="planner-section-title">Custom Trip Planner</h2>
+        </div>
+        
+        <form id="trip-planner-form" onsubmit="return false;">
+          <!-- 1. Region -->
+          <div class="form-group">
+            <label for="select-region" id="label-region">Select Region</label>
+            <div class="custom-select-wrapper">
+              <select id="select-region" class="custom-select">
+                <option value="Seoul">Seoul (Hongdae, Seongsu, Insadong)</option>
+                <option value="Busan">Busan (Haeundae, Gwangalli)</option>
+                <option value="Jeju">Jeju Island (Aewol, Pyeongdae)</option>
+                <option value="Gyeongju">Gyeongju (Historic Capital)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- 2. Duration -->
+          <div class="form-group">
+            <label for="select-duration" id="label-duration">Trip Duration</label>
+            <div class="custom-select-wrapper">
+              <select id="select-duration" class="custom-select">
+                <option value="1">1 Day (3 Spots)</option>
+                <option value="2">2 Days (5 Spots)</option>
+                <option value="3">3 Days (7 Spots)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- 3. Travel Purpose -->
+          <div class="form-group">
+            <label id="label-purpose">Travel Purpose</label>
+            <div class="multi-select-pills" id="purpose-pills">
+              <button type="button" class="pill-btn" data-value="cafe" id="opt-purpose-cafe">☕ Unique Cafes (카페)</button>
+              <button type="button" class="pill-btn" data-value="food" id="opt-purpose-food">🍔 Food & Eats (맛집)</button>
+              <button type="button" class="pill-btn" data-value="shopping" id="opt-purpose-shopping">🛍️ Local Shopping (쇼핑)</button>
+              <button type="button" class="pill-btn" data-value="culture" id="opt-purpose-culture">🏛️ History & Culture (문화/역사)</button>
+              <button type="button" class="pill-btn" data-value="nature" id="opt-purpose-nature">🌲 Nature & Views (자연)</button>
+              <button type="button" class="pill-btn" data-value="sightseeing" id="opt-purpose-sightseeing">📸 Sightseeing (관광명소)</button>
+            </div>
+          </div>
+
+          <!-- 4. Vibe Preference -->
+          <div class="form-group">
+            <label id="label-vibe">Preferred Vibe</label>
+            <div class="multi-select-pills" id="vibe-pills">
+              <button type="button" class="pill-btn" data-value="aesthetic" id="opt-vibe-aesthetic">✨ Aesthetic / Instagrammable</button>
+              <button type="button" class="pill-btn" data-value="traditional" id="opt-vibe-traditional">⛩️ Traditional / Historical</button>
+              <button type="button" class="pill-btn" data-value="nightview" id="opt-vibe-nightview">🌙 Splendid Night View</button>
+              <button type="button" class="pill-btn" data-value="local" id="opt-vibe-local">🗺️ Local Alleyways / Hidden Gem</button>
+              <button type="button" class="pill-btn" data-value="trendy" id="opt-vibe-trendy">🔥 Trendy & K-Hip</button>
+            </div>
+          </div>
+
+          <!-- Generate Action Button -->
+          <button type="button" id="btn-generate-course" class="btn-primary">
+            <i data-lucide="zap"></i>
+            <span id="btn-generate-text">Generate Custom Itinerary</span>
+          </button>
+        </form>
+
+        <!-- AI Core Console Logging -->
+        <div class="glass-card ai-console-card" id="ai-console-block">
+          <div class="console-header">
+            <span id="console-title">AI Core Recommendation Engine</span>
+            <i data-lucide="cpu" class="logo-icon" style="width:16px;height:16px;"></i>
+          </div>
+          <div class="console-steps">
+            <div class="console-step pending" id="console-step-1">
+              <i data-lucide="loader" class="spinner"></i>
+              <i data-lucide="check-circle-2" class="check"></i>
+              <span id="console-txt-1">Analyzing traveler profile and interests...</span>
+            </div>
+            <div class="console-step pending" id="console-step-2">
+              <i data-lucide="loader" class="spinner"></i>
+              <i data-lucide="check-circle-2" class="check"></i>
+              <span id="console-txt-2">Filtering advertising & promotional spam...</span>
+            </div>
+            <div class="console-step pending" id="console-step-3">
+              <i data-lucide="loader" class="spinner"></i>
+              <i data-lucide="check-circle-2" class="check"></i>
+              <span id="console-txt-3">Querying foreigner interview & local reviews...</span>
+            </div>
+            <div class="console-step pending" id="console-step-4">
+              <i data-lucide="loader" class="spinner"></i>
+              <i data-lucide="check-circle-2" class="check"></i>
+              <span id="console-txt-4">Structuring optimal route clusters...</span>
+            </div>
+          </div>
+          <div class="console-progress-bar">
+            <div class="console-progress-fill" id="console-progress-fill"></div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Right Panel: Results View (Itinerary & Details) -->
+      <section class="results-column">
+        <!-- Default State: Pre-generation Info -->
+        <div class="glass-card" id="workspace-empty-state" style="text-align: center; padding: 80px 20px;">
+          <i data-lucide="map-pin" style="width: 60px; height: 60px; color: var(--color-primary); margin-bottom: 20px; opacity: 0.8;"></i>
+          <h2 style="font-size: 1.8rem; margin-bottom: 12px;" id="empty-state-title">Ready for Your Korean Adventure?</h2>
+          <p style="color: var(--color-text-secondary); max-width: 500px; margin: 0 auto 30px;" id="empty-state-text">
+            Configure your destination, duration, and vibe, then click "Generate" to construct your personalized local roadmap backed by real foreigner traveler insights.
+          </p>
+        </div>
+
+        <!-- Populated State: Results Layout -->
+        <div class="results-container" id="results-workspace">
+          
+          <div class="results-layout">
+            
+            <!-- 1. Timeline Column -->
+            <div class="glass-card timeline-card" id="timeline-box">
+              <div class="timeline-header-bar">
+                <h2 id="timeline-panel-title">Your Tailored Course Schedule</h2>
+                <div class="day-tabs" id="day-tabs-container">
+                  <!-- JS inserts buttons like <button class="day-tab active">Day 1</button> -->
+                </div>
+              </div>
+              <div class="course-timeline" id="course-timeline-nodes">
+                <!-- JS inserts timeline nodes dynamically -->
+              </div>
+            </div>
+
+            <!-- 2. Detail and Map Column -->
+            <div class="workspace-right">
+              
+              <!-- Local Connected Map -->
+              <div class="glass-card map-canvas-card" id="map-box">
+                <div class="map-header-bar">
+                  <h3 id="map-panel-title">Local Neighborhood Guide Map</h3>
+                  <div class="map-legends">
+                    <span><span class="legend-dot place"></span><span id="legend-place-txt">Recommended Spot</span></span>
+                    <span><span class="legend-dot path"></span><span id="legend-path-txt">Optimal Path</span></span>
+                  </div>
+                </div>
+                <div class="canvas-container">
+                  <canvas id="local-route-canvas"></canvas>
+                  <div class="radar-scan-effect"></div>
+                </div>
+              </div>
+
+              <!-- AI Card Profile Detail -->
+              <div class="glass-card place-detail-card" id="detail-box">
+                <!-- Empty Prompt until card selected -->
+                <div id="detail-placeholder" class="detail-prompt">
+                  Select a place from the timeline or map to view detailed information & traveler interview quotes.
+                </div>
+                <!-- Dynamic Content Container -->
+                <div id="detail-active-content" class="detail-content" style="display: none;">
+                  <div class="detail-img-box">
+                    <img id="detail-img" src="" alt="Place Image">
+                    <div class="detail-img-overlay">
+                      <div class="detail-rating">
+                        <i data-lucide="star"></i>
+                        <span id="detail-rating-val">4.8</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="detail-header-info">
+                    <h3 id="detail-name">Place Name</h3>
+                    <p id="detail-subregion">Subregion Area</p>
+                  </div>
+
+                  <hr style="border: none; border-top: 1px solid var(--border-color); margin: 16px 0;">
+
+                  <p class="detail-description" id="detail-desc">
+                    AI generated custom local place description.
+                  </p>
+
+                  <div class="detail-grid-specs">
+                    <div class="spec-item">
+                      <div class="spec-label" id="lbl-spec-address">Address</div>
+                      <div class="spec-value" id="spec-address-val">-</div>
+                    </div>
+                    <div class="spec-item">
+                      <div class="spec-label" id="lbl-spec-english">English Support</div>
+                      <div class="spec-value" id="spec-english-val">-</div>
+                    </div>
+                    <div class="spec-item">
+                      <div class="spec-label" id="lbl-spec-menu">English Menu</div>
+                      <div class="spec-value" id="spec-menu-val">-</div>
+                    </div>
+                    <div class="spec-item">
+                      <div class="spec-label" id="lbl-spec-subway">Subway Access</div>
+                      <div class="spec-value" id="spec-subway-val">-</div>
+                    </div>
+                  </div>
+
+                  <div class="detail-interview-section">
+                    <h4 id="lbl-interview-title">Foreigner Interview Snippets</h4>
+                    <div class="interview-box">
+                      <p class="interview-quote" id="interview-quote-val">"Quote here..."</p>
+                      <div class="interview-author" id="interview-author-val">- Sarah (USA)</div>
+                    </div>
+                    <div class="local-tip-box">
+                      <div class="local-tip-header">
+                        <i data-lucide="lightbulb" style="width:16px;height:16px;"></i>
+                        <span id="lbl-tip-title">Insider Local Tip</span>
+                      </div>
+                      <div class="local-tip-content" id="local-tip-content-val">
+                        Tip contents...
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- AI Action controls -->
+                  <div class="detail-actions">
+                    <button class="btn-secondary" id="btn-regenerate-tips">
+                      <i data-lucide="refresh-cw"></i>
+                      <span id="btn-regenerate-tips-txt">AI-Regenerate Custom Tips</span>
+                    </button>
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- Toast Popup Notifications -->
+    <div class="toast-container" id="global-toast-container"></div>
+  </div>
+
+  <!-- Script Modules -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

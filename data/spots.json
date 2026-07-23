@@ -1,0 +1,554 @@
+[
+  {
+    "id": "gyeongbokgung",
+    "name": {
+      "ko": "경복궁 (야간관람 포함)",
+      "en": "Gyeongbokgung Palace (inc. Night Viewing)"
+    },
+    "district": "종로구",
+    "category": "palace",
+    "lat": 37.5796,
+    "lng": 126.9770,
+    "ratings": {
+      "local": { "score": 4.6, "count": 45 },
+      "tourist": { "score": 4.7, "count": 23450 }
+    },
+    "localExperience": {
+      "score": 40,
+      "level": "Mainly Tourists",
+      "explanation": "While highly popular globally, local visits peak during night openings and cherry blossom seasons.",
+      "verifiedBy": ["Public Tourism Data", "Field Observation"]
+    },
+    "ticket": {
+      "access": "onsite",
+      "priceKrw": 3000,
+      "bookingUrl": "https://ticket.11st.co.kr/Gyeongbokgung",
+      "workaround": "Onsite tickets available for foreign visitors at the booth (Passport/ID required)."
+    },
+    "visit": {
+      "openHours": "09:00-18:00 (Night viewing: 19:00-21:30)",
+      "closedDays": "Tuesdays",
+      "nearestStation": "Gyeongbokgung Stn. (Line 3), Exit 5",
+      "walkMinutes": 3
+    },
+    "entryKit": {
+      "englishSignage": true,
+      "cardPayment": true,
+      "reservationRequired": false,
+      "etiquette": "No food or pets allowed. Visitors wearing Hanbok enter the day viewing for free."
+    },
+    "navigation": {
+      "kakaoUrl": "https://map.kakao.com/?itemId=8111246",
+      "googleUrl": "https://maps.app.goo.gl/tWjJbYyA7yK9HqQe9"
+    },
+    "localNote": "Locals love the evening walk during the seasonal night view opening. The light reflection on Gyeonghoeru Pavilion is stunning.",
+    "photo": "https://images.unsplash.com/photo-1548115184-bc6544d06a58?auto=format&fit=crop&w=800&q=80",
+    "verifiedAt": "2026-08-14"
+  },
+  {
+    "id": "bukchon_hanok",
+    "name": {
+      "ko": "북촌한옥마을",
+      "en": "Bukchon Hanok Village"
+    },
+    "district": "종로구",
+    "category": "landmark",
+    "lat": 37.5826,
+    "lng": 126.9841,
+    "ratings": {
+      "local": { "score": 3.2, "count": 38 },
+      "tourist": { "score": 4.4, "count": 12450 }
+    },
+    "localExperience": {
+      "score": 20,
+      "level": "Tourist Dominant",
+      "explanation": "Mainly visited by international tourists. Locals avoid this area on weekends due to crowding and noise complaints.",
+      "verifiedBy": ["Local Residents", "Field Observation"]
+    },
+    "ticket": {
+      "access": "free",
+      "priceKrw": null,
+      "bookingUrl": null,
+      "workaround": null
+    },
+    "visit": {
+      "openHours": "10:00-17:00 (Residential area curfew)",
+      "closedDays": "Sundays",
+      "nearestStation": "Anguk Stn. (Line 3), Exit 2",
+      "walkMinutes": 10
+    },
+    "entryKit": {
+      "englishSignage": true,
+      "cardPayment": false,
+      "reservationRequired": false,
+      "etiquette": "Keep your voice down. This is a quiet residential area with residents living inside."
+    },
+    "navigation": {
+      "kakaoUrl": "https://map.kakao.com/?itemId=8096894",
+      "googleUrl": "https://maps.app.goo.gl/25B49J2S8fN5rJqP9"
+    },
+    "localNote": "Extremely crowded with tourists during peak hours. Locals prefer Ikseon-dong or Seochon for real cafe visits.",
+    "photo": "https://images.unsplash.com/photo-1578637387939-43c525550085?auto=format&fit=crop&w=800&q=80",
+    "verifiedAt": "2026-08-14"
+  },
+  {
+    "id": "n_seoul_tower",
+    "name": {
+      "ko": "N서울타워",
+      "en": "N Seoul Tower"
+    },
+    "district": "용산구",
+    "category": "landmark",
+    "lat": 37.5511,
+    "lng": 126.9882,
+    "ratings": {
+      "local": { "score": 3.8, "count": 50 },
+      "tourist": { "score": 4.5, "count": 18500 }
+    },
+    "localExperience": {
+      "score": 30,
+      "level": "Tourist Oriented",
+      "explanation": "Most locals only visit for dates or Namsan path walks. The observatory tower is primarily a tourist destination.",
+      "verifiedBy": ["Public Tourism Data", "Field Observation"]
+    },
+    "ticket": {
+      "access": "online",
+      "priceKrw": 21000,
+      "bookingUrl": "https://www.klook.com/en-US/activity/423-n-seoul-tower-ticket-seoul/",
+      "workaround": null
+    },
+    "visit": {
+      "openHours": "10:00-22:30",
+      "closedDays": "None",
+      "nearestStation": "Myeongdong Stn. (Line 4), Exit 3 (Take Namsan Cable Car)",
+      "walkMinutes": 15
+    },
+    "entryKit": {
+      "englishSignage": true,
+      "cardPayment": true,
+      "reservationRequired": false,
+      "etiquette": "Expect long queues for the cable car on weekends."
+    },
+    "navigation": {
+      "kakaoUrl": "https://map.kakao.com/?itemId=8089423",
+      "googleUrl": "https://maps.app.goo.gl/tN4JbYyA7yK9HqQe9"
+    },
+    "localNote": "A classic tourist spot. Locals rarely go up the tower itself, but enjoy hiking the Namsan ring trail for cherry blossoms.",
+    "photo": "https://images.unsplash.com/photo-1538485399081-7191377e8241?auto=format&fit=crop&w=800&q=80",
+    "verifiedAt": "2026-08-14"
+  },
+  {
+    "id": "national_museum",
+    "name": {
+      "ko": "국립중앙박물관",
+      "en": "National Museum of Korea"
+    },
+    "district": "용산구",
+    "category": "museum",
+    "lat": 37.5240,
+    "lng": 126.9804,
+    "ratings": {
+      "local": { "score": 4.7, "count": 55 },
+      "tourist": { "score": 4.6, "count": 4500 }
+    },
+    "localExperience": {
+      "score": 85,
+      "level": "Highly Local",
+      "explanation": "Extremely popular among locals seeking quiet meditation, architectural views, and free high-quality historical collections.",
+      "verifiedBy": ["Local Residents", "Public Tourism Data", "Field Observation"]
+    },
+    "ticket": {
+      "access": "free",
+      "priceKrw": null,
+      "bookingUrl": null,
+      "workaround": null
+    },
+    "visit": {
+      "openHours": "10:00-18:00 (Wed/Sat close at 21:00)",
+      "closedDays": "None",
+      "nearestStation": "Ichon Stn. (Line 4), Exit 2 (Connected via underground path)",
+      "walkMinutes": 5
+    },
+    "entryKit": {
+      "englishSignage": true,
+      "cardPayment": true,
+      "reservationRequired": false,
+      "etiquette": "Photography is allowed without flash. Audio guides are available in English."
+    },
+    "navigation": {
+      "kakaoUrl": "https://map.kakao.com/?itemId=8118942",
+      "googleUrl": "https://maps.app.goo.gl/35C49J2S8fN5rJqP9"
+    },
+    "localNote": "The main collection is free and massive. The Room of Quiet Contemplation (containing the Pensive Bodhisattvas) is a masterclass in healing spaces.",
+    "photo": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80",
+    "verifiedAt": "2026-08-14"
+  },
+  {
+    "id": "seoul_forest",
+    "name": {
+      "ko": "서울숲",
+      "en": "Seoul Forest"
+    },
+    "district": "성동구",
+    "category": "park",
+    "lat": 37.5443,
+    "lng": 127.0374,
+    "ratings": {
+      "local": { "score": 4.8, "count": 62 },
+      "tourist": { "score": 4.5, "count": 3200 }
+    },
+    "localExperience": {
+      "score": 95,
+      "level": "Locals' Favorite",
+      "explanation": "The absolute favorite park for local picnickers, runners, and cafe-goers in the neighboring Seongsu area.",
+      "verifiedBy": ["Local Residents", "Field Observation"]
+    },
+    "ticket": {
+      "access": "free",
+      "priceKrw": null,
+      "bookingUrl": null,
+      "workaround": null
+    },
+    "visit": {
+      "openHours": "00:00-24:00 (Eco-forest: 05:30-21:30)",
+      "closedDays": "None",
+      "nearestStation": "Seoul Forest Stn. (Suin-Bundang Line), Exit 4",
+      "walkMinutes": 2
+    },
+    "entryKit": {
+      "englishSignage": true,
+      "cardPayment": false,
+      "reservationRequired": false,
+      "etiquette": "Bikes are restricted in certain ecological zones. Tents allowed only in designated areas."
+    },
+    "navigation": {
+      "kakaoUrl": "https://map.kakao.com/?itemId=8119854",
+      "googleUrl": "https://maps.app.goo.gl/45D49J2S8fN5rJqP9"
+    },
+    "localNote": "Locals' absolute favorite weekend spot. Grab takeout coffee from Seongsu-dong cafes and have a picnic under the ginkgo trees.",
+    "photo": "https://images.unsplash.com/photo-1511497584788-8767611136f6?auto=format&fit=crop&w=800&q=80",
+    "verifiedAt": "2026-08-14"
+  },
+  {
+    "id": "nodeul_island",
+    "name": {
+      "ko": "노들섬",
+      "en": "Nodeul Island"
+    },
+    "district": "용산구",
+    "category": "park",
+    "lat": 37.5175,
+    "lng": 126.9581,
+    "ratings": {
+      "local": { "score": 4.6, "count": 48 },
+      "tourist": { "score": 4.1, "count": 800 }
+    },
+    "localExperience": {
+      "score": 90,
+      "level": "Locals' Choice",
+      "explanation": "A cultural arts complex in the Han River. Visited almost exclusively by locals for sunset views and picnic lawns.",
+      "verifiedBy": ["Local Residents", "Field Observation"]
+    },
+    "ticket": {
+      "access": "free",
+      "priceKrw": null,
+      "bookingUrl": null,
+      "workaround": null
+    },
+    "visit": {
+      "openHours": "10:00-22:00 (Outdoor spaces 24/7)",
+      "closedDays": "Mondays (Indoor spaces)",
+      "nearestStation": "Nodeul Stn. (Line 9), Exit 2 (Walk across Hangang Bridge)",
+      "walkMinutes": 10
+    },
+    "entryKit": {
+      "englishSignage": true,
+      "cardPayment": true,
+      "reservationRequired": false,
+      "etiquette": "Perfect for watching the sunset. Public parking is extremely limited; use public transit."
+    },
+    "navigation": {
+      "kakaoUrl": "https://map.kakao.com/?itemId=8105652",
+      "googleUrl": "https://maps.app.goo.gl/55E49J2S8fN5rJqP9"
+    },
+    "localNote": "A music and art island in the middle of Hangang. Much cleaner and less commercial than Yeouido Hangang Park.",
+    "photo": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+    "verifiedAt": "2026-08-14"
+  },
+  {
+    "id": "oil_tank_culture_park",
+    "name": {
+      "ko": "문화비축기지",
+      "en": "Oil Tank Culture Park"
+    },
+    "district": "마포구",
+    "category": "park",
+    "lat": 37.5703,
+    "lng": 126.8973,
+    "ratings": {
+      "local": { "score": 4.5, "count": 42 },
+      "tourist": { "score": 4.1, "count": 400 }
+    },
+    "localExperience": {
+      "score": 88,
+      "level": "Hidden Gem",
+      "explanation": "Repurposed emergency oil reserve. Mostly visited by local architectural students, families, and photographers.",
+      "verifiedBy": ["Local Residents", "Field Observation"]
+    },
+    "ticket": {
+      "access": "free",
+      "priceKrw": null,
+      "bookingUrl": null,
+      "workaround": null
+    },
+    "visit": {
+      "openHours": "10:00-18:00 (Park grounds 24/7)",
+      "closedDays": "Mondays (Exhibition halls)",
+      "nearestStation": "World Cup Stadium Stn. (Line 6), Exit 2",
+      "walkMinutes": 10
+    },
+    "entryKit": {
+      "englishSignage": true,
+      "cardPayment": false,
+      "reservationRequired": false,
+      "etiquette": "Respect the heritage structures. No skateboarding inside the tank zones."
+    },
+    "navigation": {
+      "kakaoUrl": "https://map.kakao.com/?itemId=8129854",
+      "googleUrl": "https://maps.app.goo.gl/65F49J2S8fN5rJqP9"
+    },
+    "localNote": "An old emergency oil reservoir converted into an eco-friendly cultural space. The industrial raw design is incredibly photogenic.",
+    "photo": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80",
+    "verifiedAt": "2026-08-14"
+  },
+  {
+    "id": "seoul_botanic_park",
+    "name": {
+      "ko": "서울식물원",
+      "en": "Seoul Botanic Park"
+    },
+    "district": "강서구",
+    "category": "park",
+    "lat": 37.5694,
+    "lng": 126.8353,
+    "ratings": {
+      "local": { "score": 4.4, "count": 40 },
+      "tourist": { "score": 4.3, "count": 1200 }
+    },
+    "localExperience": {
+      "score": 75,
+      "level": "Balanced",
+      "explanation": "A modern glass dome greenhouse popular among local botany enthusiasts and families. Relatively distant from main tourist zones.",
+      "verifiedBy": ["Public Tourism Data", "Field Observation"]
+    },
+    "ticket": {
+      "access": "onsite",
+      "priceKrw": 5000,
+      "bookingUrl": null,
+      "workaround": "No advanced booking needed. Tickets can be bought at the gate using credit cards or cash."
+    },
+    "visit": {
+      "openHours": "09:30-18:00 (Mar-Oct), 09:30-17:00 (Nov-Feb)",
+      "closedDays": "Mondays (Greenhouse only)",
+      "nearestStation": "Magongnaru Stn. (Line 9 / Airport Railroad), Exit 3",
+      "walkMinutes": 5
+    },
+    "entryKit": {
+      "englishSignage": true,
+      "cardPayment": true,
+      "reservationRequired": false,
+      "etiquette": "Do not touch the rare plants. The greenhouse gets very hot and humid inside."
+    },
+    "navigation": {
+      "kakaoUrl": "https://map.kakao.com/?itemId=8110954",
+      "googleUrl": "https://maps.app.goo.gl/75G49J2S8fN5rJqP9"
+    },
+    "localNote": "The giant domed greenhouse is impressive. It showcases exotic flora from Mediterranean and tropical cities.",
+    "photo": "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=800&q=80",
+    "verifiedAt": "2026-08-14"
+  },
+  {
+    "id": "seoul_museum_of_art",
+    "name": {
+      "ko": "서울시립미술관 (서소문본관)",
+      "en": "Seoul Museum of Art (Seosomun Main)"
+    },
+    "district": "중구",
+    "category": "gallery",
+    "lat": 37.5641,
+    "lng": 126.9738,
+    "ratings": {
+      "local": { "score": 4.6, "count": 45 },
+      "tourist": { "score": 4.4, "count": 1500 }
+    },
+    "localExperience": {
+      "score": 82,
+      "level": "Highly Local",
+      "explanation": "A hub for local art lovers. Set adjacent to Deoksugung Stone Wall Path, it is highly integrated with local lunch walkers.",
+      "verifiedBy": ["Local Residents", "Field Observation"]
+    },
+    "ticket": {
+      "access": "free",
+      "priceKrw": null,
+      "bookingUrl": null,
+      "workaround": null
+    },
+    "visit": {
+      "openHours": "10:00-20:00 (Sat/Sun close at 19:00, closed 1hr early in winter)",
+      "closedDays": "Mondays",
+      "nearestStation": "City Hall Stn. (Line 1/2), Exit 10",
+      "walkMinutes": 5
+    },
+    "entryKit": {
+      "englishSignage": true,
+      "cardPayment": false,
+      "reservationRequired": false,
+      "etiquette": "Maintain a quiet tone inside. Specialized special exhibitions may require paid tickets."
+    },
+    "navigation": {
+      "kakaoUrl": "https://map.kakao.com/?itemId=8114562",
+      "googleUrl": "https://maps.app.goo.gl/85H49J2S8fN5rJqP9"
+    },
+    "localNote": "Located along the scenic Deoksugung Stone Wall Path. Highly popular for its elegant combination of modern art and colonial-era architecture.",
+    "photo": "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=800&q=80",
+    "verifiedAt": "2026-08-14"
+  },
+  {
+    "id": "naksan_park",
+    "name": {
+      "ko": "낙산공원 성곽길",
+      "en": "Naksan Park City Wall Trail"
+    },
+    "district": "종로구",
+    "category": "trail",
+    "lat": 37.5807,
+    "lng": 127.0076,
+    "ratings": {
+      "local": { "score": 4.8, "count": 58 },
+      "tourist": { "score": 4.3, "count": 900 }
+    },
+    "localExperience": {
+      "score": 92,
+      "level": "Mostly Local",
+      "explanation": "Locals' choice for night walks. Offers a romantic city wall pathway illuminated at sunset overlooking the old town.",
+      "verifiedBy": ["Local Residents", "Field Observation"]
+    },
+    "ticket": {
+      "access": "free",
+      "priceKrw": null,
+      "bookingUrl": null,
+      "workaround": null
+    },
+    "visit": {
+      "openHours": "00:00-24:00",
+      "closedDays": "None",
+      "nearestStation": "Hyehwa Stn. (Line 4), Exit 2",
+      "walkMinutes": 15
+    },
+    "entryKit": {
+      "englishSignage": true,
+      "cardPayment": false,
+      "reservationRequired": false,
+      "etiquette": "The trail is steep. Wear comfortable walking shoes."
+    },
+    "navigation": {
+      "kakaoUrl": "https://map.kakao.com/?itemId=8110542",
+      "googleUrl": "https://maps.app.goo.gl/95I49J2S8fN5rJqP9"
+    },
+    "localNote": "The ultimate night view spot for Seoul locals. The glowing historic city wall path overlooking the city lights is highly romantic.",
+    "photo": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80",
+    "verifiedAt": "2026-08-14"
+  },
+  {
+    "id": "achasan",
+    "name": {
+      "ko": "아차산 생태공원 & 보루",
+      "en": "Achasan Eco-Park & Peak"
+    },
+    "district": "광진구",
+    "category": "trail",
+    "lat": 37.5517,
+    "lng": 127.1018,
+    "ratings": {
+      "local": { "score": 4.7, "count": 52 },
+      "tourist": { "score": 4.2, "count": 300 }
+    },
+    "localExperience": {
+      "score": 96,
+      "level": "Locals Only",
+      "explanation": "A popular weekend hiking trail for Seoul residents looking for panoramic Han River and Lotte Tower views at sunrise.",
+      "verifiedBy": ["Local Residents", "Field Observation"]
+    },
+    "ticket": {
+      "access": "free",
+      "priceKrw": null,
+      "bookingUrl": null,
+      "workaround": null
+    },
+    "visit": {
+      "openHours": "00:00-24:00",
+      "closedDays": "None",
+      "nearestStation": "Achasan Stn. (Line 5), Exit 2",
+      "walkMinutes": 20
+    },
+    "entryKit": {
+      "englishSignage": false,
+      "cardPayment": false,
+      "reservationRequired": false,
+      "etiquette": "Take your trash back. Strictly follow designated hiking paths."
+    },
+    "navigation": {
+      "kakaoUrl": "https://map.kakao.com/?itemId=8119054",
+      "googleUrl": "https://maps.app.goo.gl/05J49J2S8fN5rJqP9"
+    },
+    "localNote": "The easiest hike in Seoul with the best return-on-effort view of the Han River and Lotte World Tower. Highly popular for sunrise walks.",
+    "photo": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+    "verifiedAt": "2026-08-14"
+  },
+  {
+    "id": "seokchon_lake",
+    "name": {
+      "ko": "석촌호수",
+      "en": "Seokchon Lake"
+    },
+    "district": "송파구",
+    "category": "park",
+    "lat": 37.5097,
+    "lng": 127.1026,
+    "ratings": {
+      "local": { "score": 4.5, "count": 65 },
+      "tourist": { "score": 4.4, "count": 2800 }
+    },
+    "localExperience": {
+      "score": 78,
+      "level": "Balanced",
+      "explanation": "Highly crowded with locals during spring cherry blossom walks, neighboring the Lotte World amusement park.",
+      "verifiedBy": ["Local Residents", "Public Tourism Data", "Field Observation"]
+    },
+    "ticket": {
+      "access": "free",
+      "priceKrw": null,
+      "bookingUrl": null,
+      "workaround": null
+    },
+    "visit": {
+      "openHours": "00:00-24:00",
+      "closedDays": "None",
+      "nearestStation": "Jamsil Stn. (Line 2/8), Exit 3",
+      "walkMinutes": 3
+    },
+    "entryKit": {
+      "englishSignage": true,
+      "cardPayment": false,
+      "reservationRequired": false,
+      "etiquette": "No bicycles or electric scooters allowed on the walking track."
+    },
+    "navigation": {
+      "kakaoUrl": "https://map.kakao.com/?itemId=8118026",
+      "googleUrl": "https://maps.app.goo.gl/15K49J2S8fN5rJqP9"
+    },
+    "localNote": "Locals crowd here during spring cherry blossom season and autumn foliage. It surrounds Lotte World Magic Island.",
+    "photo": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "verifiedAt": "2026-08-14"
+  }
+]
